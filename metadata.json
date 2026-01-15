@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Live Voice",
+  "description": "A real-time voice AI assistant powered by Gemini 2.5 Native Audio Live API. Have natural conversations with low latency.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
